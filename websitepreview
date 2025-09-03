@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whimsical Wonders | Custom Birthday Cupcakes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root{--c-p:#FF69B4;--c-y:#FFEA00;--c-c:#FFFDD0;--c-w:#FFFFFF;--c-d:#2F2F2F;--f-h:'Permanent Marker',cursive;--f-b:'Quicksand',sans-serif}body{font-family:var(--f-b);background-color:var(--c-c);color:var(--c-d);margin:0;line-height:1.6;overflow-x:hidden;scroll-behavior:smooth}.a{max-width:900px;margin:0 auto;padding:2rem}section{padding:6rem 0;text-align:center}.b,.c,.d{font-family:var(--f-h);color:var(--c-d);text-shadow:2px 2px 0 var(--c-p);letter-spacing:2px;margin:0}.b{font-size:clamp(3rem,10vw,6rem);line-height:1}.c{font-size:clamp(2rem,7vw,4rem);margin-bottom:2rem;text-shadow:2px 2px 0 var(--c-y)}#hero{background:linear-gradient(135deg,var(--c-y) 0%,var(--c-p) 100%);height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative}.e{font-size:clamp(1.2rem,4vw,2rem);font-weight:700;color:var(--c-w);text-shadow:1px 1px 2px var(--c-d);margin-top:1rem}.f{display:inline-block;padding:1rem 2.5rem;background-color:var(--c-d);color:var(--c-w);text-decoration:none;border-radius:50px;font-weight:700;font-size:1.1rem;transition:all .3s ease;box-shadow:0 5px 15px rgba(0,0,0,.2);border:3px solid var(--c-w);text-transform:uppercase}.f:hover{transform:translateY(-5px) scale(1.05);background-color:var(--c-p);border-color:var(--c-d)}#creations{background-color:var(--c-w);border-top:10px dashed var(--c-y);border-bottom:10px dashed var(--c-p)}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;margin-top:3rem}.h{background-color:var(--c-c);border-radius:20px;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease;position:relative;box-shadow:0 8px 15px rgba(0,0,0,.1)}.h:hover{transform:scale(1.05) rotate(2deg);box-shadow:0 15px 25px rgba(0,0,0,.2)}.i{width:100%;height:250px;object-fit:cover;border-bottom:5px solid var(--c-p)}.j{padding:1.5rem}.k{font-size:1.8rem;margin:0 0 .5rem 0}#how-it-works{background-color:var(--c-c)}.l{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;margin-top:3rem}.m{background-color:var(--c-w);padding:2rem;border-radius:20px;box-shadow:0 5px 15px rgba(0,0,0,.1);max-width:250px}.m .d{font-size:2rem}#order-form{background:var(--c-p);border-top:10px dashed var(--c-y)}.n{background-color:var(--c-w);padding:2.5rem;border-radius:20px;box-shadow:0 10px 20px rgba(0,0,0,.1);max-width:600px;margin:0 auto}.o{margin-bottom:1.5rem;text-align:left}label{display:block;margin-bottom:.5rem;font-weight:700}input,textarea,select{width:100%;padding:.75rem;border:2px solid var(--c-y);border-radius:10px;background-color:var(--c-c);transition:all .3s ease;font-family:var(--f-b)}input:focus,textarea:focus,select:focus{outline:none;border-color:var(--c-p);box-shadow:0 0 8px rgba(255,105,180,.5)}.p{display:inline-block;padding:1rem 2.5rem;background-color:var(--c-d);color:var(--c-w);text-decoration:none;border-radius:50px;font-weight:700;font-size:1.1rem;border:none;cursor:pointer;transition:all .3s ease;box-shadow:0 4px 15px rgba(0,0,0,.2);text-transform:uppercase}.p:hover{transform:translateY(-5px);background-color:var(--c-y);color:var(--c-d)}
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero">
+        <h1 class="b">Whimsical Wonders</h1>
+        <p class="e">Custom Cupcakes for Your Big Day</p>
+        <a href="#order-form" class="f">Order Your Custom Batch!</a>
+    </section>
+
+    <!-- Our Creations Section -->
+    <section id="creations" class="a">
+        <h2 class="c">Our Birthday Creations</h2>
+        <div class="g">
+            <!-- Cupcake 1 -->
+            <div class="h">
+                <img src="https://placehold.co/600x400/FF69B4/FFFDD0?text=Unicorn+Magic" alt="Unicorn Themed Cupcakes" class="i">
+                <div class="j">
+                    <h3 class="k">Unicorn Magic</h3>
+                    <p>Swirls of rainbow frosting and edible glitter for a magical birthday.</p>
+                </div>
+            </div>
+            <!-- Cupcake 2 -->
+            <div class="h">
+                <img src="https://placehold.co/600x400/FFEA00/2F2F2F?text=Dino-mite+Party" alt="Dinosaur Themed Cupcakes" class="i">
+                <div class="j">
+                    <h3 class="k">Dino-mite Party</h3>
+                    <p>Adorable dinosaur toppers and a "volcano" frosting for the perfect party.</p>
+                </div>
+            </div>
+            <!-- Cupcake 3 -->
+            <div class="h">
+                <img src="https://placehold.co/600x400/FFFDD0/FF69B4?text=Space+Adventure" alt="Space Themed Cupcakes" class="i">
+                <div class="j">
+                    <h3 class="k">Space Adventure</h3>
+                    <p>Galaxy-swirled frosting and shimmering star sprinkles for a cosmic celebration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="a">
+        <h2 class="c">How It Works</h2>
+        <div class="l">
+            <div class="m">
+                <h3 class="d">1. Inquire</h3>
+                <p>Tell us about your birthday theme, flavor preferences, and event date using the form below.</p>
+            </div>
+            <div class="m">
+                <h3 class="d">2. Design</h3>
+                <p>We'll work with you to create a unique and delightful cupcake design for your celebration.</p>
+            </div>
+            <div class="m">
+                <h3 class="d">3. Enjoy</h3>
+                <p>We'll deliver a batch of beautiful, delicious cupcakes for your special day!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Order Form Section -->
+    <section id="order-form" class="a">
+        <h2 class="c">Let's Create Your Cupcakes!</h2>
+        <div class="n">
+            <form action="#" method="post">
+                <div class="o">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="o">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="o">
+                    <label for="event-date">Event Date</label>
+                    <input type="date" id="event-date" name="event-date" required>
+                </div>
+                <div class="o">
+                    <label for="quantity">Number of Cupcakes</label>
+                    <input type="number" id="quantity" name="quantity" min="12" required>
+                </div>
+                <div class="o">
+                    <label for="design-details">Cupcake Design & Flavor Ideas</label>
+                    <textarea id="design-details" name="design-details" rows="6" required placeholder="Describe your dream cupcakes!"></textarea>
+                </div>
+                <button type="submit" class="p">Submit Order Request</button>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
